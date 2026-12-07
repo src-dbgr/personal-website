@@ -4,7 +4,7 @@ This project is no longer maintained and has reached its End of Life (EOL).
 
 It has been migrated to [Next.js](https://github.com/src-dbgr/devsam.io). 
 The new site is live [devsam.io](https://devsam.io). 
-The new repository will soon be available for public access, there you will find the latest updates and ongoing development.
+The new repository is publicly available at [src-dbgr/devsam.io](https://github.com/src-dbgr/devsam.io), where you will find the latest updates and ongoing development.
 
 # Personal web app
 
